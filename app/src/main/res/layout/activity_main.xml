@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#14320f"
+    android:padding="30dp">
+
+    <ImageView
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginBottom="25dp"
+        android:src="@drawable/casino"
+        android:contentDescription="Logo" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CASINO"
+        android:textColor="#e2b808"
+        android:textStyle="bold"
+        android:textSize="34sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Inicie sesión para continuar"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:layout_marginBottom="35dp"/>
+
+    <EditText
+        android:id="@+id/txtDocumento"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Documento"
+        android:textColorHint="#808080"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#e2b808"
+        android:inputType="number"/>
+
+    <EditText
+        android:id="@+id/txtPassword"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="18dp"
+        android:hint="Contraseña"
+        android:textColorHint="#808080"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#e2b808"
+        android:inputType="textPassword"/>
+
+    <CheckBox
+        android:id="@+id/chkRecordar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="Recordar contraseña"
+        android:textColor="#FFFFFF"
+        android:buttonTint="#8BC34A"/>
+
+    <Button
+        android:id="@+id/btnIngresar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="30dp"
+        android:text="INGRESAR"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="#14320f"
+        android:backgroundTint="#e2b808"/>
+
+</LinearLayout>
